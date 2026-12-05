@@ -4,7 +4,7 @@ _All-in-one recon & low-hanging-fruit automation tool for bug hunters and web se
 ---
 
 ## 📸 Main Interface
-![screenshot](https://github.com/00xZ/eye/blob/main/scan_help.png?raw=true)
+![screenshot](https://github.com/00xZ/eye/blob/main/Screenshot_2026-12-05_07-06-49.png?raw=true)
 
 ---
 
