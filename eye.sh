@@ -799,7 +799,7 @@ all_actions=(
     --lfi-nuclei
     --csrf
     --crlf
-    --js-secret
+    --js-secrets
     --keys
     --nuke-cve
     --dalfox
@@ -831,7 +831,7 @@ run_action() {
         --exploit)     vuln2 ;;
         --lscan)       lscan ;;
         --odd-scan)    of ;;
-        --js)    js_secrets ;;
+        --js)          js_secrets ;;
         --ts)          touchy_scan ;;
         --sqli2)       sqli_inj_scanqli ;;
         --sqli3)       sqli_sniper ;;
