@@ -196,7 +196,7 @@ dalfox() {
     cat output/$domain/sqli.txt| dalfox pipe --custom-payload "'" --grep 'SQL syntax\|mysql_fetch\|ORA-01756\|PostgreSQL.*ERROR' | anew output/$domain/sqli_vuln.txt
     cat output/$domain/xss.txt| dalfox pipe --custom-payload ';id' --custom-payload '|id' --custom-payload '`id`' --grep 'uid=.*gid=' | anew output/$domain/cmdinj_vuln.txt
     #cat output/$domain/csrf.txt| dalfox pipe --custom-payload 'an interastsh url'
-    cat output/$domain/xss.txt | dalfox pipe | anew output/$domain/xss_vuln.txt
+    cat output/$domain/xss.txt | dalfox pipe --waf-evasion --context-aware --deep-domxss --detailed-analysis --force-headless-verification -F -S| anew output/$domain/xss_vuln.txt
     found output/$domain/dalfox_vuln.txt "Dalfox hits"
 }
 vuln2() {
